@@ -1,0 +1,73 @@
+# Environment files - الأهم!
+.env
+.env.*
+!.env.example
+
+# Dependencies - مش محتاجهم لأن بنعمل composer install في الـ Dockerfile
+/vendor
+/node_modules
+
+# Git files
+.git
+.gitignore
+.gitattributes
+.github
+
+# IDE & Editors
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+/tests
+/phpunit.xml
+/.phpunit.result.cache
+/coverage
+
+# Storage files - نظفها
+/storage/*.key
+/storage/logs/*
+!storage/logs/.gitkeep
+/storage/framework/cache/*
+!storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!storage/framework/views/.gitkeep
+/storage/app/public/*
+!storage/app/public/.gitkeep
+
+# Build & Deployment
+/docker-compose*.yml
+/Dockerfile
+/.dockerignore
+*.md
+/README.md
+/CHANGELOG.md
+/docs
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*.sql
+*.dump
+
+# Laravel specific
+/bootstrap/cache/*
+!bootstrap/cache/.gitkeep
+/public/hot
+/public/storage
+/public/mix-manifest.json
